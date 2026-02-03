@@ -1,1 +1,1 @@
-# MSSA Multi-Scale Semantic Alignment for Enhanced Image-Text Retrieval
+# MSSA:Multi-Scale Semantic Alignment for Enhanced Image-Text Retrieval
